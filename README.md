@@ -4,7 +4,7 @@ A REST API for campus club management, event discovery, registrations (with uniq
 
 ## Live Deployment
 - **Base URL:** 'https://campusflow-dapf.onrender.com'
-- **Interactive Swagger Docs:** 'https://campusflow-dapf.onrender.com\docs'
+- **Interactive Swagger Docs:** 'https://campusflow-dapf.onrender.com/docs'
 - **Health Check:** `GET /`
 
 *(Note: Hosted on Render's free tier—the first request after inactivity may take ~30–50 seconds to wake up.)*
