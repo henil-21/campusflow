@@ -29,6 +29,16 @@ def register(payload: UserRegisterRequest, db: Session = Depends(get_db)):
             detail="An account with this email already exists",
         )
 
+    if payload.reg_number:
+        existing_reg = db.scalar(
+            select(User).where(User.reg_number == payload.reg_number)
+        )
+        if existing_reg:
+            raise HTTPException(
+                status_code=status.HTTP_409_CONFLICT,
+                detail="An account with this registration number already exists",
+            )
+
     user = User(
         name=payload.name,
         email=payload.email,
